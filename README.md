@@ -8,7 +8,7 @@ practice-data.csv — original supplied practice dataset (24 records)
 mock-input.json — JSON copy of the 24 synthetic records loaded by the page
 data-dictionary (1).csv — field definitions and units
 validation-template.csv — test log (normal, missing/unreachable, and constraint violation cases)
-Screenshots/ — validation evidence (T01-normal-24-services.png, T02-missing-or-fetch-error.png, T03-invalid-price.png)
+ validation evidence (T01-normal-24-services.png, T02-missing-or-fetch-error.png, T03-invalid-price.png)
 
 ## How to Run Locally
 
