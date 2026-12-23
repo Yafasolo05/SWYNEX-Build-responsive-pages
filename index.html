@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to services</a>
+
+    <header class="site-header">
+      <div class="container">
+        <h1>Service Booking Directory</h1>
+        <p class="subtitle">Browse available synthetic services by name, duration, price, and time slot.</p>
+      </div>
+    </header>
+  
+    <main id="main-content" class="container">
+      <section class="controls" aria-label="Filter services">
+        <div class="control-group">
+          <label for="slot-filter">Available slot</label>
+          <select id="slot-filter">
+            <option value="all">All slots</option>
+            <option value="09:00">09:00</option>
+            <option value="11:00">11:00</option>
+            <option value="15:30">15:30</option>
+          </select>
+        </div>
+  
+        <div class="control-group">
+          <label for="search-input">Search by ID or name</label>
+          <input id="search-input" type="search" placeholder="e.g. SERVICE-0001 or Sample A" />
+        </div>
+  
+        <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+      </section>
+  
+      <section aria-label="Service list">
+        <div id="error-banner" class="alert alert-error" role="alert" hidden></div>
+        <div id="empty-state" class="alert alert-empty" hidden>
+          No services match your current data or filter.
+        </div>
+        <div id="services-grid" class="services-grid"></div>
+      </section>
+    </main>
+  
+    <footer class="site-footer">
+      <div class="container">
+        <p>Practice project using fictional synthetic data (no real bookings or personal data).</p>
+      </div>
+    </footer>
+  
+    <script src="script.js"></script>
+</body>
+</html>

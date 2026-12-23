@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 synthetic services from mock-input.json render cleanly with ID name duration price and available slot,All 24 services loaded and displayed as responsive cards (Showing 24 of 24 services.),PASS,Screenshots/T01-normal-24-services.png
+T02,Missing or empty input,Unreachable or missing input shows an error banner instead of silently filling blank values,Missing mock-input.json returned HTTP 404 and displayed error banner with 0 services loaded.,PASS,Screenshots/T02-missing-or-fetch-error.png
+T03,Constraint violation,Record with negative price (-6) is flagged visually and its Select Service button is disabled,SERVICE-0001 card turned red with validation warning (Invalid price must be >= 0) and disabled button.,PASS,Screenshots/T03-invalid-price.png
